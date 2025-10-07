@@ -1,0 +1,96 @@
+/* Tổng thể */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7f9fc;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Khung chính */
+  .container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 40px;
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    border-bottom: 3px solid #4a90e2;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .avatar {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4a90e2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+  }
+  
+  h1 {
+    font-size: 28px;
+    color: #2b2b2b;
+    margin-bottom: 5px;
+  }
+  
+  h2 {
+    color: #4a90e2;
+    border-left: 5px solid #4a90e2;
+    padding-left: 10px;
+    margin-top: 30px;
+  }
+  
+  p, li {
+    font-size: 16px;
+  }
+  
+  /* Danh sách */
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  ul li::before {
+    content: "• ";
+    color: #4a90e2;
+    font-weight: bold;
+  }
+  
+  /* Liên hệ */
+  .contact {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #666;
+  }
+  
+  /* Kỹ năng */
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .skill-badge {
+    background: #4a90e2;
+    color: #fff;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+  
+  /* Chân trang */
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+  }
